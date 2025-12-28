@@ -13,7 +13,7 @@
                 "samplesPerSecond": 4
             },
             "showDevDebugOutput": "none",
-            "preLaunchTask": "CMake: build",
+            "preLaunchTask": "Build and Upload",
             "svdFile": "${cwd}/svd/STM32G030.svd"
         }
     ]
